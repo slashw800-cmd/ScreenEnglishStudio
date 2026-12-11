@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen English Studio</title><link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">ES</div><div><h1>Screen English Studio</h1><p>Build natural English, one episode at a time</p></div></div>
+  <div class="top-actions"><span class="local-note"><span class="status-dot"></span> Personal learning space</span></div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="nav-title">YOUR STUDY SPACE</div>
+    <nav class="nav" id="nav">
+      <button class="active" data-view="overview"><span>⌂</span> Overview</button>
+      <button data-view="vocabulary"><span>▤</span> Vocabulary</button>
+      <button data-view="expressions"><span>❝</span> Expressions</button>
+      <button data-view="review"><span>↻</span> Review cards</button>
+      <button data-view="practice"><span>▧</span> Reading & speaking</button>
+      <button data-view="workplace"><span>▣</span> Workplace English</button>
+    </nav>
+    <div class="side-note"><b>Study tip</b><br>Short, regular practice is more useful than trying to memorize everything at once.</div>
+  </aside>
+  <main class="main">
+    <div class="toolbar">
+      <select class="select" id="showSelect" aria-label="Filter by show"><option value="all">All shows</option></select>
+      <select class="select" id="seasonSelect" aria-label="Filter by season"><option value="all">All seasons</option></select>
+      <select class="select" id="episodeSelect" aria-label="Filter by episode"><option value="all">All episodes</option></select>
+      <input class="search" id="globalSearch" placeholder="Search words, meanings, expressions..." aria-label="Search learning content">
+    </div>
+    <section id="content"></section>
+  </main>
+</div>
+<div class="footer">Screen English Studio · Your progress stays in this browser</div>
+</div>
+<script src="data/episodes.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
