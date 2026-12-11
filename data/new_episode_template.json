@@ -1,0 +1,65 @@
+{
+  "id": "s01e03",
+  "series": "Friends",
+  "season": 1,
+  "episode": 3,
+  "title": "Episode title",
+  "alternateTitle": "",
+  "level": "Intermediate",
+  "themes": [
+    "Theme 1",
+    "Theme 2"
+  ],
+  "summary": "A short summary in your own words.",
+  "vocabulary": [
+    [
+      "word or phrase",
+      "中文释义",
+      "A natural example sentence."
+    ]
+  ],
+  "expressions": [
+    [
+      "Useful expression",
+      "中文释义",
+      "When to use it.",
+      "A practical workplace example."
+    ]
+  ],
+  "patterns": [
+    [
+      "Sentence pattern",
+      "中文释义",
+      "A practical example."
+    ]
+  ],
+  "dialogue": [
+    {
+      "speaker": "Character",
+      "quote": "A short excerpt.",
+      "meaning": "中文释义",
+      "focus": "Language point"
+    }
+  ],
+  "passage": {
+    "title": "Original practice passage",
+    "text": "Write an original practice paragraph here.",
+    "translation": "这里写中文解释。"
+  },
+  "workplace": [
+    [
+      "Situation",
+      "A practical sentence for work.",
+      "中文释义"
+    ]
+  ],
+  "speaking": [
+    "A speaking prompt."
+  ],
+  "listeningTips": [
+    "A listening tip."
+  ],
+  "studyPlan": [
+    "A simple learning task."
+  ]
+}
